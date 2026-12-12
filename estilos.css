@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.65;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.contenedor {
+  width: 92%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* Enlaces de toda la página (orden LVHA) */
+a:link    { color: purple; }
+a:visited { color: blueviolet; }
+a:hover   { color: aquamarine; }
+a:active  { color: pink; }
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #1844d6;
+  outline-offset: 4px;
+}
+
+.cabecera {
+  background: #0b1f4d;
+  color: white;
+  padding: 1rem 0;
+}
+
+.controles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem 0;
+}
+
+.loco {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
+
+/* Footer */
+.pie {
+  background: #0b1f4d;
+  color: white;
+  padding: 2rem 0;
+}
+
+/* Enlaces del footer (orden LVHA) */
+.pie a:link    { color: white; }
+.pie a:visited { color: white; }
+.pie a:hover   { color: aquamarine; }
+.pie a:active  { color: pink; }
+
+.pie a:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
+}
+
+.redes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+}
+
+.redes a {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.redes img {
+  filter: invert(1);
+}
+
+/* El @media siempre al final */
+@media (max-width: 600px) {
+  .controles {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  input,
+  select,
+  button {
+    width: 100%;
+  }
+
+  .redes {
+    flex-direction: column;
+    gap: .6rem;
+  }
+}

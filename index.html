@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waza Travels</title>
+    <meta name="description" content="Waza Travels: planifica tu próximo escape por Puerto Rico.">
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="java.js" defer></script>
+</head>
+<body>
+
+    <header class="cabecera">
+        <div class="contenedor">
+            <h1>Waza Travels</h1>
+        </div>
+    </header>
+
+    <main class="contenedor">
+        <section class="controles">
+
+            <label for="saludo">Escribe algo</label>
+            <input type="text" id="saludo" placeholder="Escribe aquí">
+
+            <button type="button" onclick="cambiar()">Cambiar</button>
+
+            <details class="desplegable">
+                <summary>Opciones</summary>
+                <ul class="submenu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Cómo funciona</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </details>
+
+            <label for="opciones">Elige una opción</label>
+            <select id="opciones">
+                <option value="">Selecciona una opción</option>
+                <option value="inicio">Inicio</option>
+                <option value="servicios">Cómo funciona</option>
+                <option value="contacto">Contacto</option>
+            </select>
+
+            <label for="metodo">Elige un método</label>
+            <select id="metodo">
+                <option value="binario">Binario</option>
+                <option value="json">JSON</option>
+                <option value="modular">Modular</option>
+            </select>
+
+            <label for="destino">Elige un destino</label>
+            <select id="destino">
+                <option value="flash">Hola</option>
+                <option value="crash">Blast</option>
+                <option value="splash">Conquer</option>
+                <option value="dash">Dash</option>
+            </select>
+
+        </section>
+    </main>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <p>Waza Travels · Planifica tu próximo escape por Puerto Rico</p>
+
+            <nav class="redes" aria-label="Enlaces a redes sociales">
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">
+                    <img src="Youtube_logo.png" alt="" width="24" height="24">YouTube
+                </a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                    <img src="iconos/instagram.svg" alt="" width="24" height="24">Instagram
+                </a>
+                <a href="https://ripley.pandape.computrabajo.com/Vacancy/Vacancies?search=true&IdsLocation3=Chorrillos" target="_blank" rel="noopener noreferrer">
+                    <img src="Youtube_logo.png" alt="" width="24" height="24">Página de Ripley
+                </a>
+            </nav>
+
+            <p>Apoyando jóvenes desde 2026</p>
+        </div>
+    </footer>
+
+</body>
+</html>
